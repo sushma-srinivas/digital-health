@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MindCampus AI",
+  "description": "A comprehensive digital mental health and psychological support system for higher education students, featuring AI-driven counseling, mood tracking, and personalized wellness resources.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
